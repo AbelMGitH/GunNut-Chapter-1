@@ -108,6 +108,7 @@
     <defName>HRK_SAFiftyEight</defName>
     <label>SA-58 L</label>
     <description>Improved version of the FAL. This custom SA-58 comes with a drum mag and 1-6x scope as well as some attachments to improve recoil control and ergonomics.</description>
+    <rotatable>true</rotatable>
     <graphicData>
       <texPath>Things/Weapons/HRK_SAFiftyEight</texPath>
       <graphicClass>Graphic_Single</graphicClass>

@@ -9,7 +9,7 @@
                 <li Class="PatchOperationAddModExtension">
                     <xpath>/Defs/ThingDef[defName="HRK_MPSevenAOne"] </xpath>
                     <value>
-                        <li Class="VFECore.ThingDefExtension">
+                        <li Class="VEF.Things.ThingDefExtension">
                             <usableWithShields>true</usableWithShields>
                         </li>
                     </value>
@@ -18,7 +18,7 @@
                 <li Class="PatchOperationAddModExtension">
                     <xpath>/Defs/ThingDef[defName="HRK_GlockSeventeen"] </xpath>
                     <value>
-                        <li Class="VFECore.ThingDefExtension">
+                        <li Class="VEF.Things.ThingDefExtension">
                             <usableWithShields>true</usableWithShields>
                         </li>
                     </value>
